@@ -100,6 +100,7 @@ final class MealStore {
         let start = day.start(in: timeZone)
         meal.occurredAt = calendar.date(bySettingHour: clock.hour ?? 12, minute: clock.minute ?? 0, second: clock.second ?? 0, of: start) ?? start
         meal.localDay = day.description
+        meal.timeZoneID = timeZone.identifier
         meal.updatedAt = Date()
         try commit()
         try clearCompletionIfEmpty(oldDay)
