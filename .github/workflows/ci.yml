@@ -26,4 +26,5 @@ jobs:
           set -o pipefail
           DEST=$(xcrun simctl list devices available | grep -m1 -oE 'iPhone 1[0-9][^(]*' | sed 's/ *$//')
           xcodebuild -project ios/Luma.xcodeproj -scheme Luma -destination "platform=iOS Simulator,name=$DEST" \
-            -only-testing:LumaTests CODE_SIGNING_ALLOWED=NO test | tail -n 80
+            -only-testing:LumaTests CODE_SIGNING_ALLOWED=NO test > build.log 2>&1 || { grep -E 'error:|failed' build.log | sort -u | head -60; tail -n 40 build.log; exit 1; }
+          grep -E 'Executed|passed|failed' build.log | tail -n 20

@@ -86,7 +86,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Luma.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Luma";
 			}; name = Release; };
-		13681D5EFE3524924AA530FF = {isa = PBXNativeTarget; buildConfigurationList = 67B28380CA93990984765192; buildPhases = (B0C43BDD1DA08331868908B7, 9B603BD6BFC40FA1FADABA62, CED5A4E51C3D323A8B7E15D6, ); buildRules = (); dependencies = (6F19C0D0B474A3507A635AE8, ); fileSystemSynchronizedGroups = (796DBDA3211EE35B31BD6836, ); name = LumaTests; productName = LumaTests; productReference = E311991C5A02EADA1247FD93; productType = "com.apple.product-type.bundle.unit-test"; };
+		13681D5EFE3524924AA530FF = {isa = PBXNativeTarget; buildConfigurationList = 67B28380CA93990984765192; buildPhases = (B0C43BDD1DA08331868908B7, 9B603BD6BFC40FA1FADABA62, CED5A4E51C3D323A8B7E15D6, ); buildRules = (); dependencies = (6F19C0D0B474A3507A635AE8, ); fileSystemSynchronizedGroups = (796DBDA3211EE35B31BD6836, ); name = LumaTests; packageProductDependencies = (2BAFBE90D711F96380E9193E, ); productName = LumaTests; productReference = E311991C5A02EADA1247FD93; productType = "com.apple.product-type.bundle.unit-test"; };
 		9B15854E6FD0B95BA958AB60 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		C476427CDE93CF2D79D2D1DE = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		7A5283BC70A03F2E899B9F35 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };

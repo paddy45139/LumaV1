@@ -81,7 +81,8 @@ for name, ptype, product, _, base, dbg, rel in targets:
     o.append(f'\t\t{cd} = {{isa = XCBuildConfiguration; {xc}buildSettings = {settings({**base, **dbg})}; name = Debug; }};')
     o.append(f'\t\t{cr} = {{isa = XCBuildConfiguration; {xc}buildSettings = {settings({**base, **rel})}; name = Release; }};')
     lists.append(f'\t\t{cl} = {{isa = XCConfigurationList; buildConfigurations = ({cd}, {cr}, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; }};')
-    pkgs = f"packageProductDependencies = ({PKGDEP}, ); " if name == "Luma" else ""
+    # LumaTests only needs the module for `import LumaCore`; symbols come from the host app via BUNDLE_LOADER.
+    pkgs = f"packageProductDependencies = ({PKGDEP}, ); " if name in ("Luma", "LumaTests") else ""
     o.append(f'\t\t{T} = {{isa = PBXNativeTarget; buildConfigurationList = {cl}; buildPhases = ({", ".join(phases)}, ); buildRules = (); dependencies = ({deps}); '
              f'fileSystemSynchronizedGroups = ({oid(name + "sync")}, ); name = {name}; {pkgs}productName = {name}; productReference = {oid(name + "product")}; productType = "{ptype}"; }};')
 
