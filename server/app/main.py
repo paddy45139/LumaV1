@@ -184,4 +184,5 @@ def _check_ids(draft: ModelDraft) -> None:
 def app_factory() -> FastAPI:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
     logging.getLogger("uvicorn.access").disabled = True
+    logging.getLogger("httpx").setLevel(logging.WARNING)
     return create_app()
