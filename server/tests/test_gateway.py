@@ -285,10 +285,11 @@ def test_a11_barcodes():
     assert not is_valid_barcode("4006381333932") and not is_valid_barcode("12ab")
     products = {"0036000291452": map_open_food_facts("0036000291452", {"status": 1, "product": {"product_name": "Test", "nutriments": {"energy-kcal_100g": 50, "proteins_100g": 1}}})}
     c = TestClient(create_app(settings(), RecordingProvider(), BarcodeService(lambda code: products.get(code))))
-    r = c.get("/v1/barcodes/0036000291452")
+    r = c.get("/v1/barcodes/0036000291452", headers=AUTH)
     assert r.status_code == 200 and r.json()["food"]["barcode"] == "0036000291452"
     assert "carbs_g" not in r.json()["food"]["nutrients"]
-    assert c.get("/v1/barcodes/4006381333931").status_code == 404
-    assert c.get("/v1/barcodes/4006381333932").status_code == 400
+    assert c.get("/v1/barcodes/4006381333931", headers=AUTH).status_code == 404
+    assert c.get("/v1/barcodes/4006381333932", headers=AUTH).status_code == 400
     c2 = TestClient(create_app(settings(), RecordingProvider(), BarcodeService()))
-    assert c2.get("/v1/barcodes/4006381333931").status_code == 503
+    assert c2.get("/v1/barcodes/4006381333931", headers=AUTH).status_code == 503
+    assert c.get("/v1/barcodes/0036000291452").status_code == 401
