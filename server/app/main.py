@@ -92,6 +92,11 @@ def create_app(settings: Settings | None = None, provider: Provider | None = Non
     def authorize(authorization: Optional[str] = Header(default=None)) -> str:
         if not settings.ai_configured or provider is None:
             raise GatewayError(503, "not_configured")
+        return authorize_beta(authorization)
+
+    def authorize_beta(authorization: Optional[str] = Header(default=None)) -> str:
+        if not settings.beta_access_token:
+            raise GatewayError(503, "not_configured")
         expected = f"Bearer {settings.beta_access_token}"
         if authorization is None or not _constant_eq(authorization, expected):
             raise GatewayError(401, "unauthorized")
@@ -156,7 +161,7 @@ def create_app(settings: Settings | None = None, provider: Provider | None = Non
         return await run_in_threadpool(run, TaskType.PHOTO, requestId, revision, hint or "", [], data)
 
     @app.get("/v1/barcodes/{code}")
-    def barcode_lookup(code: str, _: str = Depends(authorize)):
+    def barcode_lookup(code: str, _: str = Depends(authorize_beta)):
         if not is_valid_barcode(code):
             raise GatewayError(400, "invalid_barcode", "Dieser Barcode ist ungültig.")
         if not barcode.available:
