@@ -1,0 +1,138 @@
+{
+  "synthetic": true,
+  "perGrams": 100,
+  "foods": {
+    "A": {
+      "energy_kcal": 370,
+      "protein_g": 13,
+      "carbs_g": 60,
+      "fat_g": 7,
+      "magnesium_mg": 130
+    },
+    "B": {
+      "energy_kcal": 60,
+      "protein_g": 4,
+      "carbs_g": 5,
+      "fat_g": 2.5,
+      "magnesium_mg": 12
+    },
+    "C": {
+      "energy_kcal": 100,
+      "protein_g": 5,
+      "carbs_g": 10,
+      "fat_g": 4,
+      "magnesium_mg": null
+    },
+    "D": {
+      "energy_kcal": 100,
+      "protein_g": 5,
+      "carbs_g": 10,
+      "fat_g": 4,
+      "magnesium_mg": 0
+    }
+  },
+  "cases": {
+    "F1": {
+      "grams": {
+        "A": 60,
+        "B": 150
+      },
+      "expectedKnownSum": {
+        "energy_kcal": 312.0,
+        "protein_g": 13.8,
+        "carbs_g": 43.5,
+        "fat_g": 7.95,
+        "magnesium_mg": 96.0
+      },
+      "missingKeys": []
+    },
+    "F2": {
+      "grams": {
+        "A": 40,
+        "B": 150
+      },
+      "expectedKnownSum": {
+        "energy_kcal": 238.0,
+        "protein_g": 11.2,
+        "carbs_g": 31.5,
+        "fat_g": 6.55,
+        "magnesium_mg": 70.0
+      },
+      "missingKeys": []
+    },
+    "F3": {
+      "grams": {
+        "A": 60,
+        "B": 150,
+        "C": 100
+      },
+      "expectedKnownSum": {
+        "energy_kcal": 412.0,
+        "protein_g": 18.8,
+        "carbs_g": 53.5,
+        "fat_g": 11.95,
+        "magnesium_mg": 96.0
+      },
+      "missingKeys": [
+        "magnesium_mg"
+      ]
+    },
+    "F4": {
+      "grams": {
+        "A": 60,
+        "B": 150,
+        "D": 100
+      },
+      "expectedKnownSum": {
+        "energy_kcal": 412.0,
+        "protein_g": 18.8,
+        "carbs_g": 53.5,
+        "fat_g": 11.95,
+        "magnesium_mg": 96.0
+      },
+      "missingKeys": []
+    },
+    "F5": {
+      "grams": {
+        "A": 30,
+        "B": 75
+      },
+      "expectedKnownSum": {
+        "energy_kcal": 156.0,
+        "protein_g": 6.9,
+        "carbs_g": 21.75,
+        "fat_g": 3.975,
+        "magnesium_mg": 48.0
+      },
+      "missingKeys": []
+    },
+    "F6": {
+      "days": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F1",
+        null,
+        null
+      ],
+      "complete": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "expected": {
+        "energyMean": 343.5,
+        "energyDays": 4,
+        "magnesiumSum": 262,
+        "magnesiumDays": 3,
+        "magnesiumTopSource": "A",
+        "magnesiumTopAmount": 208
+      }
+    }
+  }
+}

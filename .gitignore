@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+xcuserdata/
+DerivedData/
+*.sqlite
+ios/Config/Local.xcconfig
+data/build/
