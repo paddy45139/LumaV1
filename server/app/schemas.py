@@ -30,6 +30,8 @@ class DraftItem(Strict):
 class ClientDraftItem(DraftItem):
     """Client may send 'manual' origin for user-edited rows; mapped to 'stated' before the model call."""
     origin: Literal["stated", "estimated", "unknown", "manual"]
+    quantity: Optional[float] = Field(default=None, gt=0, allow_inf_nan=False)
+    unit: Optional[Unit] = None
 
 
 class ParseRequest(Strict):
