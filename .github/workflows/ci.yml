@@ -1,0 +1,26 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  core-and-server:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: swift-actions/setup-swift@v2
+        with: { swift-version: "5.10" }
+      - run: swift test --package-path ios/LumaCore
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r server/requirements.txt && cd server && python -m pytest -q
+  ios:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and unit-test on simulator
+        run: |
+          set -o pipefail
+          DEST=$(xcrun simctl list devices available | grep -m1 -oE 'iPhone 1[0-9][^(]*' | sed 's/ *$//')
+          xcodebuild -project ios/Luma.xcodeproj -scheme Luma -destination "platform=iOS Simulator,name=$DEST" \
+            -only-testing:LumaTests CODE_SIGNING_ALLOWED=NO test | tail -n 80

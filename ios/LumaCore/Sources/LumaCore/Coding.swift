@@ -64,6 +64,11 @@ public struct CatalogFile: Codable, Sendable {
     public var isDemo: Bool
     public var foods: [FoodVersion]
 
+    public init(schemaVersion: Int, source: String, version: String, license: String, isDemo: Bool, foods: [FoodVersion]) {
+        self.schemaVersion = schemaVersion; self.source = source; self.version = version
+        self.license = license; self.isDemo = isDemo; self.foods = foods
+    }
+
     public static func load(from data: Data) throws -> CatalogFile {
         let file = try JSONDecoder().decode(CatalogFile.self, from: data)
         for food in file.foods { try FoodValidator.validate(food) }

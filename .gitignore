@@ -7,3 +7,5 @@ __pycache__/
 xcuserdata/
 DerivedData/
 *.sqlite
+ios/Config/Local.xcconfig
+data/build/

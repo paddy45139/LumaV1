@@ -44,6 +44,7 @@ public struct NutrientTotal: Equatable, Sendable {
     public var missingCount = 0
     public var isComplete: Bool { missingCount == 0 && knownCount > 0 }
     public var hasData: Bool { knownCount > 0 }
+    public init() {}
 }
 
 public enum NutritionCalculator {
