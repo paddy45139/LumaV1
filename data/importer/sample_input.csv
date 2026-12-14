@@ -1,0 +1,6 @@
+external_id,name,brand,barcode,preparation,basis_amount,basis_unit,aliases,category,attribution,energy_kcal,protein_g,carbs_g,fat_g,magnesium_mg
+A,Haferflocken,,,dry,100,g,Hafer,Getreide,Synthetische Testdaten,370,13,60,7,130
+B,Naturjoghurt,,,unknown,100,g,Joghurt,Milchprodukte,Synthetische Testdaten,60,4,5,"2,5",12
+C,Testprodukt,,,unknown,100,g,,Test,Synthetische Testdaten,100,5,10,4,
+D,Testprodukt Null,,,unknown,100,g,,Test,Synthetische Testdaten,100,5,10,4,0
+X,Kaputt,,,unknown,100,g,,Test,Synthetische Testdaten,100,5,10,150,

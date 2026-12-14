@@ -1,0 +1,5 @@
+[
+  {"id": "t1", "text": "60 Gramm Haferflocken und 150 Gramm Naturjoghurt", "expected": [{"query": "Haferflocken", "grams": 60}, {"query": "Naturjoghurt", "grams": 150}]},
+  {"id": "t2", "text": "Doch nur 40 Gramm Haferflocken", "correctionOf": "t1"},
+  {"id": "p1", "image": "photos/bowl.jpg", "hint": "Lachs-Bowl"}
+]
