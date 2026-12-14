@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import logging
+from starlette.concurrency import run_in_threadpool
 import time
 import uuid
 from collections import defaultdict, deque
@@ -152,7 +153,7 @@ def create_app(settings: Settings | None = None, provider: Provider | None = Non
             raise GatewayError(413, "payload_too_large")
         if not data.startswith(b"\xff\xd8\xff"):
             raise GatewayError(415, "unsupported_media_type")
-        return run(TaskType.PHOTO, requestId, revision, hint or "", [], data)
+        return await run_in_threadpool(run, TaskType.PHOTO, requestId, revision, hint or "", [], data)
 
     @app.get("/v1/barcodes/{code}")
     def barcode_lookup(code: str):
