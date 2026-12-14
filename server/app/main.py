@@ -156,7 +156,7 @@ def create_app(settings: Settings | None = None, provider: Provider | None = Non
         return await run_in_threadpool(run, TaskType.PHOTO, requestId, revision, hint or "", [], data)
 
     @app.get("/v1/barcodes/{code}")
-    def barcode_lookup(code: str):
+    def barcode_lookup(code: str, _: str = Depends(authorize)):
         if not is_valid_barcode(code):
             raise GatewayError(400, "invalid_barcode", "Dieser Barcode ist ungültig.")
         if not barcode.available:
