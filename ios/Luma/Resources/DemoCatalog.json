@@ -1,0 +1,759 @@
+{
+ "schemaVersion": 1,
+ "source": "demo",
+ "version": "2026.12",
+ "license": "Demo-Beispieldaten, nur für Vorführung",
+ "isDemo": true,
+ "foods": [
+  {
+   "source": "demo",
+   "externalId": "oats",
+   "version": "1",
+   "name": "Haferflocken",
+   "preparation": "dry",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Hafer",
+    "Porridge Haferflocken"
+   ],
+   "portions": [
+    {
+     "label": "1 EL",
+     "unit": "tbsp",
+     "count": 1,
+     "equivalentAmount": 10,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 370,
+    "protein_g": 13,
+    "carbs_g": 60,
+    "fat_g": 7,
+    "magnesium_mg": 130,
+    "calcium_mg": 50,
+    "iron_mg": 4.0,
+    "fiber_g": 10
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "grain"
+  },
+  {
+   "source": "demo",
+   "externalId": "yogurt",
+   "version": "1",
+   "name": "Naturjoghurt",
+   "preparation": "unknown",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Joghurt"
+   ],
+   "portions": [
+    {
+     "label": "1 EL",
+     "unit": "tbsp",
+     "count": 1,
+     "equivalentAmount": 15,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 60,
+    "protein_g": 4,
+    "carbs_g": 5,
+    "fat_g": 2.5,
+    "magnesium_mg": 12,
+    "calcium_mg": 120,
+    "fiber_g": 0
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "dairy"
+  },
+  {
+   "source": "demo",
+   "externalId": "egg",
+   "version": "1",
+   "name": "Ei",
+   "preparation": "cooked",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Eier",
+    "Hühnerei",
+    "Ei gekocht"
+   ],
+   "portions": [
+    {
+     "label": "1 Stück (M)",
+     "unit": "piece",
+     "count": 1,
+     "equivalentAmount": 58,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 150,
+    "protein_g": 12.5,
+    "carbs_g": 0.7,
+    "fat_g": 10.5,
+    "magnesium_mg": 12,
+    "calcium_mg": 55,
+    "iron_mg": 1.9,
+    "fiber_g": 0
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "protein"
+  },
+  {
+   "source": "demo",
+   "externalId": "avocado",
+   "version": "1",
+   "name": "Avocado",
+   "preparation": "raw",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Avocados"
+   ],
+   "portions": [
+    {
+     "label": "1 Stück ohne Kern",
+     "unit": "piece",
+     "count": 1,
+     "equivalentAmount": 140,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 160,
+    "protein_g": 2,
+    "carbs_g": 8.5,
+    "fat_g": 14.7,
+    "magnesium_mg": 29,
+    "calcium_mg": 12,
+    "iron_mg": 0.6,
+    "fiber_g": 6.7
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "fruit"
+  },
+  {
+   "source": "demo",
+   "externalId": "wholegrain_bread",
+   "version": "1",
+   "name": "Vollkornbrot",
+   "preparation": "unknown",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Vollkornbrot Scheibe",
+    "Brot"
+   ],
+   "portions": [
+    {
+     "label": "1 Scheibe",
+     "unit": "piece",
+     "count": 1,
+     "equivalentAmount": 50,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 220,
+    "protein_g": 8,
+    "carbs_g": 40,
+    "fat_g": 1.5,
+    "magnesium_mg": 60,
+    "iron_mg": 2.2,
+    "fiber_g": 7
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "grain"
+  },
+  {
+   "source": "demo",
+   "externalId": "cappuccino",
+   "version": "1",
+   "name": "Cappuccino",
+   "preparation": "unknown",
+   "basisAmount": 100,
+   "basisUnit": "ml",
+   "aliases": [
+    "Kaffee mit Milch"
+   ],
+   "portions": [
+    {
+     "label": "1 Tasse",
+     "unit": "portion",
+     "count": 1,
+     "equivalentAmount": 200,
+     "equivalentUnit": "ml",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 40,
+    "protein_g": 2.2,
+    "carbs_g": 3.2,
+    "fat_g": 2.1,
+    "fiber_g": 0
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "drink"
+  },
+  {
+   "source": "demo",
+   "externalId": "banana",
+   "version": "1",
+   "name": "Banane",
+   "preparation": "raw",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Bananen"
+   ],
+   "portions": [
+    {
+     "label": "1 Stück",
+     "unit": "piece",
+     "count": 1,
+     "equivalentAmount": 120,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 95,
+    "protein_g": 1.1,
+    "carbs_g": 21,
+    "fat_g": 0.3,
+    "magnesium_mg": 32,
+    "calcium_mg": 6,
+    "iron_mg": 0.3,
+    "fiber_g": 2
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "fruit"
+  },
+  {
+   "source": "demo",
+   "externalId": "salmon",
+   "version": "1",
+   "name": "Lachs",
+   "preparation": "cooked",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Lachsfilet",
+    "Lachs gegart"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 200,
+    "protein_g": 22,
+    "carbs_g": 0,
+    "fat_g": 12.5,
+    "magnesium_mg": 30,
+    "calcium_mg": 10,
+    "iron_mg": 0.4,
+    "fiber_g": 0
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "protein"
+  },
+  {
+   "source": "demo",
+   "externalId": "rice_cooked",
+   "version": "1",
+   "name": "Reis",
+   "preparation": "cooked",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Reis gekocht",
+    "Basmatireis gekocht"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 130,
+    "protein_g": 2.7,
+    "carbs_g": 28,
+    "fat_g": 0.3,
+    "magnesium_mg": 12,
+    "calcium_mg": 10,
+    "iron_mg": 0.2,
+    "fiber_g": 0.4
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "grain"
+  },
+  {
+   "source": "demo",
+   "externalId": "rice_raw",
+   "version": "1",
+   "name": "Reis",
+   "preparation": "raw",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Reis roh",
+    "Reis ungekocht"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 350,
+    "protein_g": 7,
+    "carbs_g": 78,
+    "fat_g": 0.6,
+    "magnesium_mg": 25,
+    "calcium_mg": 10,
+    "iron_mg": 0.8,
+    "fiber_g": 1.3
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "grain"
+  },
+  {
+   "source": "demo",
+   "externalId": "pasta_cooked",
+   "version": "1",
+   "name": "Nudeln",
+   "preparation": "cooked",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Pasta gekocht",
+    "Spaghetti gekocht"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 150,
+    "protein_g": 5.5,
+    "carbs_g": 30,
+    "fat_g": 0.9,
+    "magnesium_mg": 18,
+    "iron_mg": 0.5,
+    "fiber_g": 1.8
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "grain"
+  },
+  {
+   "source": "demo",
+   "externalId": "pasta_dry",
+   "version": "1",
+   "name": "Nudeln",
+   "preparation": "dry",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Pasta trocken",
+    "Spaghetti roh"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 355,
+    "protein_g": 12.5,
+    "carbs_g": 70,
+    "fat_g": 1.5,
+    "magnesium_mg": 50,
+    "iron_mg": 1.4,
+    "fiber_g": 3.5
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "grain"
+  },
+  {
+   "source": "demo",
+   "externalId": "peas",
+   "version": "1",
+   "name": "Erbsen",
+   "preparation": "cooked",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Edamame",
+    "Grüne Erbsen"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 80,
+    "protein_g": 5.4,
+    "carbs_g": 12,
+    "fat_g": 0.4,
+    "magnesium_mg": 33,
+    "calcium_mg": 25,
+    "iron_mg": 1.5,
+    "fiber_g": 5
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "legume"
+  },
+  {
+   "source": "demo",
+   "externalId": "lentils_cooked",
+   "version": "1",
+   "name": "Linsen",
+   "preparation": "cooked",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Linsen gekocht"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 115,
+    "protein_g": 9,
+    "carbs_g": 17,
+    "fat_g": 0.4,
+    "magnesium_mg": 36,
+    "calcium_mg": 19,
+    "iron_mg": 3.3,
+    "fiber_g": 8
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "legume"
+  },
+  {
+   "source": "demo",
+   "externalId": "almonds",
+   "version": "1",
+   "name": "Mandeln",
+   "preparation": "raw",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Mandel"
+   ],
+   "portions": [
+    {
+     "label": "1 Handvoll",
+     "unit": "portion",
+     "count": 1,
+     "equivalentAmount": 25,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 600,
+    "protein_g": 21,
+    "carbs_g": 6,
+    "fat_g": 52,
+    "magnesium_mg": 270,
+    "calcium_mg": 250,
+    "iron_mg": 3.7,
+    "fiber_g": 12
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "nuts"
+  },
+  {
+   "source": "demo",
+   "externalId": "milk",
+   "version": "1",
+   "name": "Milch 1,5 %",
+   "preparation": "unknown",
+   "basisAmount": 100,
+   "basisUnit": "ml",
+   "aliases": [
+    "Milch",
+    "Fettarme Milch"
+   ],
+   "portions": [
+    {
+     "label": "1 Glas",
+     "unit": "portion",
+     "count": 1,
+     "equivalentAmount": 200,
+     "equivalentUnit": "ml",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 47,
+    "protein_g": 3.4,
+    "carbs_g": 4.8,
+    "fat_g": 1.5,
+    "magnesium_mg": 11,
+    "calcium_mg": 120,
+    "fiber_g": 0
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "dairy"
+  },
+  {
+   "source": "demo",
+   "externalId": "oat_drink",
+   "version": "1",
+   "name": "Haferdrink",
+   "preparation": "unknown",
+   "basisAmount": 100,
+   "basisUnit": "ml",
+   "aliases": [
+    "Hafermilch"
+   ],
+   "portions": [
+    {
+     "label": "1 Glas",
+     "unit": "portion",
+     "count": 1,
+     "equivalentAmount": 200,
+     "equivalentUnit": "ml",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 45,
+    "protein_g": 0.5,
+    "carbs_g": 6.5,
+    "fat_g": 1.5,
+    "fiber_g": 0.8
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "dairy"
+  },
+  {
+   "source": "demo",
+   "externalId": "apple",
+   "version": "1",
+   "name": "Apfel",
+   "preparation": "raw",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Äpfel"
+   ],
+   "portions": [
+    {
+     "label": "1 Stück",
+     "unit": "piece",
+     "count": 1,
+     "equivalentAmount": 150,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 55,
+    "protein_g": 0.3,
+    "carbs_g": 12,
+    "fat_g": 0.2,
+    "magnesium_mg": 5,
+    "calcium_mg": 5,
+    "iron_mg": 0.2,
+    "fiber_g": 2.3
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "fruit"
+  },
+  {
+   "source": "demo",
+   "externalId": "carrot",
+   "version": "1",
+   "name": "Möhre",
+   "preparation": "raw",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Karotte",
+    "Möhren",
+    "Karotten"
+   ],
+   "portions": [
+    {
+     "label": "1 Stück",
+     "unit": "piece",
+     "count": 1,
+     "equivalentAmount": 80,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 36,
+    "protein_g": 0.9,
+    "carbs_g": 7,
+    "fat_g": 0.2,
+    "magnesium_mg": 12,
+    "calcium_mg": 35,
+    "iron_mg": 0.3,
+    "fiber_g": 2.9
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "vegetable"
+  },
+  {
+   "source": "demo",
+   "externalId": "berries",
+   "version": "1",
+   "name": "Beerenmischung",
+   "preparation": "raw",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Beeren",
+    "Heidelbeeren"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 45,
+    "protein_g": 1,
+    "carbs_g": 8,
+    "fat_g": 0.5,
+    "magnesium_mg": 15,
+    "calcium_mg": 20,
+    "iron_mg": 0.6,
+    "fiber_g": 4
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "fruit"
+  },
+  {
+   "source": "demo",
+   "externalId": "olive_oil",
+   "version": "1",
+   "name": "Olivenöl",
+   "preparation": "unknown",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Öl"
+   ],
+   "portions": [
+    {
+     "label": "1 EL",
+     "unit": "tbsp",
+     "count": 1,
+     "equivalentAmount": 10,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 880,
+    "protein_g": 0,
+    "carbs_g": 0,
+    "fat_g": 99.6,
+    "magnesium_mg": 0,
+    "calcium_mg": 1,
+    "iron_mg": 0.6,
+    "fiber_g": 0
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "fat"
+  },
+  {
+   "source": "demo",
+   "externalId": "butter",
+   "version": "1",
+   "name": "Butter",
+   "preparation": "unknown",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [],
+   "portions": [
+    {
+     "label": "1 TL",
+     "unit": "tsp",
+     "count": 1,
+     "equivalentAmount": 5,
+     "equivalentUnit": "g",
+     "source": "demo"
+    }
+   ],
+   "nutrients": {
+    "energy_kcal": 740,
+    "protein_g": 0.7,
+    "carbs_g": 0.6,
+    "fat_g": 82,
+    "magnesium_mg": 2,
+    "calcium_mg": 15,
+    "fiber_g": 0
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "fat"
+  },
+  {
+   "source": "demo",
+   "externalId": "chicken",
+   "version": "1",
+   "name": "Hähnchenbrust",
+   "preparation": "cooked",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Hähnchen",
+    "Huhn"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 150,
+    "protein_g": 30,
+    "carbs_g": 0,
+    "fat_g": 3,
+    "magnesium_mg": 30,
+    "calcium_mg": 10,
+    "iron_mg": 0.6,
+    "fiber_g": 0
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "protein"
+  },
+  {
+   "source": "demo",
+   "externalId": "spinach",
+   "version": "1",
+   "name": "Spinat",
+   "preparation": "raw",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [
+    "Blattspinat"
+   ],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 23,
+    "protein_g": 2.9,
+    "carbs_g": 0.6,
+    "fat_g": 0.4,
+    "magnesium_mg": 58,
+    "calcium_mg": 99,
+    "iron_mg": 2.7,
+    "fiber_g": 2.2
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "vegetable"
+  },
+  {
+   "source": "demo",
+   "externalId": "tofu",
+   "version": "1",
+   "name": "Tofu",
+   "preparation": "unknown",
+   "basisAmount": 100,
+   "basisUnit": "g",
+   "aliases": [],
+   "portions": [],
+   "nutrients": {
+    "energy_kcal": 130,
+    "protein_g": 13,
+    "carbs_g": 2,
+    "fat_g": 7.5,
+    "magnesium_mg": 60,
+    "calcium_mg": 350,
+    "iron_mg": 2.5,
+    "fiber_g": 1
+   },
+   "attribution": "Demo · Beispieldaten (gerundete Richtwerte, nicht verifiziert)",
+   "category": "legume"
+  }
+ ]
+}
