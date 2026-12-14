@@ -402,6 +402,7 @@ struct DraftItemRow: View {
                     .frame(width: 80)
                     .textFieldStyle(.roundedBorder)
                     .onSubmit(commit)
+                    .onChange(of: text) { _, _ in if LumaFormat.parseDecimal(text) != nil { commit() } }
                     .onChange(of: focused) { _, isFocused in if !isFocused { commit() } }
                     .accessibilityLabel("Menge für \(item.displayName)")
                 Menu(item.unit?.label ?? "Einheit") {
