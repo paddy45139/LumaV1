@@ -2,7 +2,7 @@
 
 Legende: ✅ automatisiert verifiziert · 🟡 implementiert, nicht ausgeführt (benötigt Xcode/Gerät) · ⛔ offen
 
-Verifiziert in dieser Umgebung (Linux): `swift test` LumaCore 32/32, `pytest` Server 39/39. **Kein iOS-Build, Simulator oder Gerät wurde in dieser Sitzung ausgeführt**; die GitHub-Action `ios` (macos-15) baut und führt `LumaTests` aus.
+Verifiziert in dieser Umgebung (Linux): `swift test` LumaCore 27/27, `pytest` Server 39/39. **Kein iOS-Build, Simulator oder Gerät wurde in dieser Sitzung ausgeführt**; die GitHub-Action `ios` (macos-15) baut und führt `LumaTests` aus.
 
 ## Fixtures & Fachlogik
 | ID | Kriterium | Status | Nachweis |

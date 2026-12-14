@@ -18,7 +18,7 @@ Nährwerte berechnet ausschließlich die App deterministisch aus versionierten L
 ## Start
 **Tests (Linux/macOS):**
 ```bash
-swift test --package-path ios/LumaCore            # 32 Tests (F1–F6, Validierung, Perioden, Drafts, Demo-Parser)
+swift test --package-path ios/LumaCore            # 27 Tests (F1–F6, Validierung, Perioden, Drafts, Demo-Parser)
 pip install -r server/requirements.txt && (cd server && python -m pytest -q)   # 39 Tests
 ```
 **iOS:** `open ios/Luma.xcodeproj`, Team unter Signing wählen, Scheme `Luma`, iPhone-Simulator starten.
