@@ -4,13 +4,16 @@ on:
   push:
     branches: [main]
 jobs:
-  core-and-server:
+  core:
+    runs-on: ubuntu-latest
+    container: swift:5.10-jammy
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test --package-path ios/LumaCore
+  server:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: swift-actions/setup-swift@v2
-        with: { swift-version: "5.10" }
-      - run: swift test --package-path ios/LumaCore
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r server/requirements.txt && cd server && python -m pytest -q
