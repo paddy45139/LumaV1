@@ -47,7 +47,10 @@ struct SettingsView: View {
             } header: { Text("Tagesziele") } footer: { Text("Richtwerte, keine medizinische Empfehlung.") }
             Section("Datenschutz") {
                 Toggle("Text-Analyse erlaubt", isOn: Binding(get: { profile.textConsent }, set: { profile.textConsent = $0; save() }))
+                    .disabled(!profile.textConsent)
                 Toggle("Foto-Analyse erlaubt", isOn: Binding(get: { profile.photoConsent }, set: { profile.photoConsent = $0; save() }))
+                    .disabled(!profile.photoConsent)
+                Text("Erteilt wird die Einwilligung vor der ersten Analyse, hier kannst du sie widerrufen.").font(.footnote).foregroundStyle(Theme.inkSecondary)
                 Toggle("Fotos auf dem Gerät behalten", isOn: Binding(get: { profile.keepPhotos }, set: { profile.keepPhotos = $0; save() }))
                 Text("Ohne Einwilligung sendet Luma nichts. Audio wird nie übertragen.").font(.footnote).foregroundStyle(Theme.inkSecondary)
             }
