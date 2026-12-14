@@ -181,7 +181,8 @@ final class ReviewModel: Hashable, Identifiable {
     func save() -> Bool {
         do {
             if let editing {
-                try app.store.update(editing, with: draft, type: mealType, at: date, day: day)
+                let keptDay = date == editing.occurredAt ? LocalDay(editing.localDay) : nil
+                try app.store.update(editing, with: draft, type: mealType, at: date, day: keptDay ?? day)
             } else {
                 try app.store.save(&draft, type: mealType, at: date, day: day, timeZone: app.timeZone, photo: photo, keepPhoto: app.store.profile().keepPhotos)
             }
