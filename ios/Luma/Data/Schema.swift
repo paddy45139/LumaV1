@@ -52,7 +52,7 @@ enum LumaSchemaV1: VersionedSchema {
         init(draftId: UUID, title: String, mealType: String, occurredAt: Date, localDay: String, timeZoneID: String) {
             id = UUID(); self.draftId = draftId; revision = 1; self.title = title; self.mealType = mealType
             self.occurredAt = occurredAt; self.localDay = localDay; self.timeZoneID = timeZoneID
-            createdAt = Date(); updatedAt = createdAt
+            let now = Date(); createdAt = now; updatedAt = now
         }
 
         var sortedItems: [MealItemRecord] { items.sorted { $0.position < $1.position } }
