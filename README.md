@@ -28,7 +28,7 @@ pip install -r server/requirements.txt && (cd server && python -m pytest -q)   #
 **Gateway:**
 ```bash
 cd server && cp .env.example .env   # AI_API_KEY, BETA_ACCESS_TOKEN setzen (nie committen)
-set -a; . ./.env; set +a; uvicorn app.main:app --port 8000
+set -a; . ./.env; set +a; uvicorn --factory app.main:app_factory --port 8000
 ```
 Ohne Schlüssel antwortet `/health` mit `aiConfigured:false`; Analyse-Routen liefern `503 ai_not_configured`, die App bleibt manuell nutzbar.
 
