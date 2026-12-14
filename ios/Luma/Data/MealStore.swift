@@ -93,9 +93,12 @@ final class MealStore {
 
     func move(_ meal: MealRecord, to day: LocalDay, timeZone: TimeZone) throws {
         let oldDay = meal.localDay
-        guard let from = LocalDay(oldDay) else { return }
-        let offset = meal.occurredAt.timeIntervalSince(from.start(in: timeZone))
-        meal.occurredAt = day.start(in: timeZone).addingTimeInterval(offset)
+        guard LocalDay(oldDay) != nil else { return }
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = timeZone
+        let clock = calendar.dateComponents([.hour, .minute, .second], from: meal.occurredAt)
+        let start = day.start(in: timeZone)
+        meal.occurredAt = calendar.date(bySettingHour: clock.hour ?? 12, minute: clock.minute ?? 0, second: clock.second ?? 0, of: start) ?? start
         meal.localDay = day.description
         meal.updatedAt = Date()
         try commit()
