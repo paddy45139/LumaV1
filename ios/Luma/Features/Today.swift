@@ -21,6 +21,10 @@ struct TodayView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 dayHeader(day)
+                if UserDefaults.standard.bool(forKey: "luma.storeFailed") {
+                    Label("Speicher konnte nicht geöffnet werden. Neue Einträge gehen beim Beenden verloren.", systemImage: "exclamationmark.triangle.fill")
+                        .font(.footnote).foregroundStyle(Theme.warning).card()
+                }
                 if app.mode == .demo { DemoBadge() }
                 summary(totals: totals, goal: goal, profile: profile)
                 mealsSection(meals)

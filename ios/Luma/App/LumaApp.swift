@@ -13,6 +13,7 @@ struct LumaApp: App {
         let container: ModelContainer
         do {
             container = try LumaStore.container(demo: mode == .demo, inMemory: uiTesting)
+            UserDefaults.standard.set(false, forKey: "luma.storeFailed")
         } catch {
             // Never silently drop user data: fall back to memory and tell the user via the banner below.
             container = try! LumaStore.container(demo: true, inMemory: true)
