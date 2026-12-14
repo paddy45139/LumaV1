@@ -359,7 +359,13 @@ struct ReviewView: View {
                     .accessibilityLabel("Korrektur sprechen")
                     .disabled(model.isAnalyzing)
             }
-            Button("Speichern") { if model.save() { onFinish() } }
+            Button("Speichern") {
+                UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
+                Task { @MainActor in
+                    await Task.yield()
+                    if model.save() { onFinish() }
+                }
+            }
                 .buttonStyle(PrimaryButtonStyle())
                 .disabled(!model.canSave)
                 .accessibilityIdentifier("saveMeal")
@@ -403,7 +409,6 @@ struct DraftItemRow: View {
                     .frame(width: 80)
                     .textFieldStyle(.roundedBorder)
                     .onSubmit(commit)
-                    .onChange(of: text) { _, _ in if LumaFormat.parseDecimal(text) != nil { commit() } }
                     .onChange(of: focused) { _, isFocused in if !isFocused { commit() } }
                     .accessibilityLabel("Menge für \(item.displayName)")
                 Menu(item.unit?.label ?? "Einheit") {
